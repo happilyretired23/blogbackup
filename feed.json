@@ -7,6 +7,30 @@
 	"items": [
 		
 			{
+				"id": "http://ffmike.micro.blog/2026/11/28/once-a-live-tree-now.html",
+				"title": "Once a live tree, now a thriving and diverse ecosystem of tiny things.",
+				"content_html": "<p><a href=\"https://glass.photo/ffmike/JXQUM1tRLMN5XzA66Ttjy\"><img src=\"uploads/2026/l3bvc3qvyjjhothmyjgtntbkmi00ntg4lwfiotmtndayztaxmdfmzdc2l3bob3rv.jpg\" width=\"3072\" height=\"2308\"/></a></p>\n",
+				"content_text": "<a href=\"https://glass.photo/ffmike/JXQUM1tRLMN5XzA66Ttjy\"><img src=\"uploads/2026/l3bvc3qvyjjhothmyjgtntbkmi00ntg4lwfiotmtndayztaxmdfmzdc2l3bob3rv.jpg\" width=\"3072\" height=\"2308\"/></a>\n",
+				"date_published": "2026-11-28T05:55:22-08:00",
+				"url": "https://larkfarm.com/2026/11/28/once-a-live-tree-now.html"
+			},
+			{
+				"id": "http://ffmike.micro.blog/2026/11/27/leaves-and-their-ghosts.html",
+				"title": "Leaves and their ghosts.",
+				"content_html": "<p><a href=\"https://glass.photo/ffmike/77H1gFcwJ4hZwTstJE3bKE\"><img src=\"uploads/2026/l3bvc3qvytg4zwjjnwqtodc0ms00mwi4lwjhy2itodniymy4yjfhnthhl3bob3rv.jpg\" width=\"3072\" height=\"2308\"/></a></p>\n",
+				"content_text": "<a href=\"https://glass.photo/ffmike/77H1gFcwJ4hZwTstJE3bKE\"><img src=\"uploads/2026/l3bvc3qvytg4zwjjnwqtodc0ms00mwi4lwjhy2itodniymy4yjfhnthhl3bob3rv.jpg\" width=\"3072\" height=\"2308\"/></a>\n",
+				"date_published": "2026-11-27T14:39:39-08:00",
+				"url": "https://larkfarm.com/2026/11/27/leaves-and-their-ghosts.html"
+			},
+			{
+				"id": "http://ffmike.micro.blog/2026/11/27/another-damp-morning-in-oregon.html",
+				"title": "Another damp morning in Oregon (with bonus tiny bee).",
+				"content_html": "<p><a href=\"https://glass.photo/ffmike/47mBR4hfc5yBWABtzkCT2f\"><img src=\"uploads/2026/l3bvc3qvyzuzogu5zgmtytm4mi00ngrhltk4otutogjkztriymuyztiwl3bob3rv.jpg\" width=\"3072\" height=\"2308\"/></a></p>\n",
+				"content_text": "<a href=\"https://glass.photo/ffmike/47mBR4hfc5yBWABtzkCT2f\"><img src=\"uploads/2026/l3bvc3qvyzuzogu5zgmtytm4mi00ngrhltk4otutogjkztriymuyztiwl3bob3rv.jpg\" width=\"3072\" height=\"2308\"/></a>\n",
+				"date_published": "2026-11-27T10:47:26-08:00",
+				"url": "https://larkfarm.com/2026/11/27/another-damp-morning-in-oregon.html"
+			},
+			{
 				"id": "http://ffmike.micro.blog/2026/11/27/surfs-up.html",
 				"title": "Surf's up.",
 				"content_html": "<p><a href=\"https://glass.photo/ffmike/6lU6wfLdNSw1q0PGOLmt0E\"><img src=\"uploads/2026/l3bvc3qvn2nhmmexyzutnzbmmy00njhilwe3nmutotaymzdjmjzmnji2l3bob3rv.jpg\" width=\"3072\" height=\"2308\"/></a></p>\n",
@@ -25,8 +49,8 @@
 			{
 				"id": "http://ffmike.micro.blog/2026/11/26/supporting-cast.html",
 				
-				"content_html": "<p>&ldquo;Supporting Cast&rdquo;</p>\n<img src=\"uploads/2026/20261125-0140.jpg\" width=\"600\" height=\"337\" alt=\"group of mushrooms on a mossy log\">\n",
-				"content_text": "\"Supporting Cast\"\n\n<img src=\"uploads/2026/20261125-0140.jpg\" width=\"600\" height=\"337\" alt=\"group of mushrooms on a mossy log\">\n",
+				"content_html": "<p>&ldquo;Supporting Cast&rdquo;</p>\n<img src=\"https://cdn.uploads.micro.blog/209740/2026/20261125-0140.jpg\" width=\"600\" height=\"337\" alt=\"group of mushrooms on a mossy log\">\n",
+				"content_text": "\"Supporting Cast\"\n\n<img src=\"https://cdn.uploads.micro.blog/209740/2026/20261125-0140.jpg\" width=\"600\" height=\"337\" alt=\"group of mushrooms on a mossy log\">\n",
 				"date_published": "2026-11-26T08:00:57-08:00",
 				"url": "https://larkfarm.com/2026/11/26/supporting-cast.html"
 			},
