@@ -7,6 +7,46 @@
 	"items": [
 		
 			{
+				"id": "http://ffmike.micro.blog/2026/12/12/holiday-slime-mold.html",
+				"title": "Holiday slime mold.",
+				"content_html": "<p><a href=\"https://glass.photo/ffmike/gJPnOBDSr0nXekHNuptGS\"><img src=\"uploads/2026/l3bvc3qvodllyja0ztutodg1ni00yjc5ltg4mzmtyzmymje4njzkmtuxl3bob3rv.jpg\" width=\"3072\" height=\"2308\"/></a></p>\n",
+				"content_text": "<a href=\"https://glass.photo/ffmike/gJPnOBDSr0nXekHNuptGS\"><img src=\"uploads/2026/l3bvc3qvodllyja0ztutodg1ni00yjc5ltg4mzmtyzmymje4njzkmtuxl3bob3rv.jpg\" width=\"3072\" height=\"2308\"/></a>\n",
+				"date_published": "2026-12-12T07:46:43-08:00",
+				"url": "https://larkfarm.com/2026/12/12/holiday-slime-mold.html"
+			},
+			{
+				"id": "http://ffmike.micro.blog/2026/12/12/sometimes-we-get-a-little.html",
+				"title": "Sometimes we get a little sun and the results can be magical.",
+				"content_html": "<p><a href=\"https://glass.photo/ffmike/7J8iLWefx08y8Jj3TiUEGC\"><img src=\"uploads/2026/l3bvc3qvm2zmnjewnzutodeyns00mdm0lwixnzitm2q2yzjmnwm0nmu5l3bob3rv.jpg\" width=\"3072\" height=\"1728\"/></a></p>\n",
+				"content_text": "<a href=\"https://glass.photo/ffmike/7J8iLWefx08y8Jj3TiUEGC\"><img src=\"uploads/2026/l3bvc3qvm2zmnjewnzutodeyns00mdm0lwixnzitm2q2yzjmnwm0nmu5l3bob3rv.jpg\" width=\"3072\" height=\"1728\"/></a>\n",
+				"date_published": "2026-12-12T05:23:40-08:00",
+				"url": "https://larkfarm.com/2026/12/12/sometimes-we-get-a-little.html"
+			},
+			{
+				"id": "http://ffmike.micro.blog/2026/12/12/alley-art.html",
+				
+				"content_html": "<p>&ldquo;Alley Art&rdquo;</p>\n<img src=\"uploads/2026/20261211-0005.jpg\" width=\"600\" height=\"333\" alt=\"mural in Eugene\">\n",
+				"content_text": "\"Alley Art\"\n\n<img src=\"uploads/2026/20261211-0005.jpg\" width=\"600\" height=\"333\" alt=\"mural in Eugene\">\n",
+				"date_published": "2026-12-12T04:52:12-08:00",
+				"url": "https://larkfarm.com/2026/12/12/alley-art.html"
+			},
+			{
+				"id": "http://ffmike.micro.blog/2026/12/12/microblog-challenge-day-winterinfocus-flannel.html",
+				
+				"content_html": "<p>micro.blog challenge Day 5</p>\n<p>#WinterInFocus #Flannel</p>\n<img src=\"uploads/2026/20261201-0015.jpg\" width=\"600\" height=\"450\" alt=\"macro shot of crumpled flannel\">\n",
+				"content_text": "micro.blog challenge Day 5\n\n#WinterInFocus #Flannel\n\n<img src=\"uploads/2026/20261201-0015.jpg\" width=\"600\" height=\"450\" alt=\"macro shot of crumpled flannel\">\n",
+				"date_published": "2026-12-12T04:41:26-08:00",
+				"url": "https://larkfarm.com/2026/12/12/microblog-challenge-day-winterinfocus-flannel.html"
+			},
+			{
+				"id": "http://ffmike.micro.blog/2026/12/11/drops.html",
+				"title": "Drops.",
+				"content_html": "<p><a href=\"https://glass.photo/ffmike/439eVzXfTVIN5gAd3iW8Dg\"><img src=\"uploads/2026/l3bvc3qvnda5mjg0n2itmmeyns00yjvjlwe4y2qtmmi1otk0mmvlyjk0l3bob3rv.jpg\" width=\"3072\" height=\"2308\"/></a></p>\n",
+				"content_text": "<a href=\"https://glass.photo/ffmike/439eVzXfTVIN5gAd3iW8Dg\"><img src=\"uploads/2026/l3bvc3qvnda5mjg0n2itmmeyns00yjvjlwe4y2qtmmi1otk0mmvlyjk0l3bob3rv.jpg\" width=\"3072\" height=\"2308\"/></a>\n",
+				"date_published": "2026-12-11T13:44:45-08:00",
+				"url": "https://larkfarm.com/2026/12/11/drops.html"
+			},
+			{
 				"id": "http://ffmike.micro.blog/2026/12/11/the-eds-up-ugh-fine.html",
 				
 				"content_html": "<p><a href=\"https://buttondown.com/edyong209/archive/the-eds-up-ugh-fine-let-s-talk-about-ai/\">The Ed&rsquo;s Up - Ugh, Fine, Let’s Talk About AI</a></p>\n<blockquote>\n<p>I abhor these tools and the companies that create them. I find discussions about what they’re good at, and whether they can equal or surpass human achievement in various fields, to be distractions from the more crucial discussion about whether they should be used at all. And I think the answer is no.</p>\n</blockquote>\n<p>This. Very much this.</p>\n",
@@ -17,24 +57,24 @@
 			{
 				"id": "http://ffmike.micro.blog/2026/12/11/microblog-challenge-day-winterinfocus-crimson.html",
 				
-				"content_html": "<p>micro.blog challenge Day 4</p>\n<p>#WinterInFocus #Crimson</p>\n<img src=\"uploads/2026/20261201-0010.jpg\" width=\"600\" height=\"337\" alt=\"bright red marker on white paper\">\n",
-				"content_text": "micro.blog challenge Day 4\n\n#WinterInFocus #Crimson\n\n<img src=\"uploads/2026/20261201-0010.jpg\" width=\"600\" height=\"337\" alt=\"bright red marker on white paper\">\n",
+				"content_html": "<p>micro.blog challenge Day 4</p>\n<p>#WinterInFocus #Crimson</p>\n<img src=\"https://cdn.uploads.micro.blog/209740/2026/20261201-0010.jpg\" width=\"600\" height=\"337\" alt=\"bright red marker on white paper\">\n",
+				"content_text": "micro.blog challenge Day 4\n\n#WinterInFocus #Crimson\n\n<img src=\"https://cdn.uploads.micro.blog/209740/2026/20261201-0010.jpg\" width=\"600\" height=\"337\" alt=\"bright red marker on white paper\">\n",
 				"date_published": "2026-12-11T04:28:54-08:00",
 				"url": "https://larkfarm.com/2026/12/11/microblog-challenge-day-winterinfocus-crimson.html"
 			},
 			{
 				"id": "http://ffmike.micro.blog/2026/12/10/misty-moss.html",
 				"title": "Misty moss.",
-				"content_html": "<p><a href=\"https://glass.photo/ffmike/5lvf213PQqVCytb8hWjCGq\"><img src=\"uploads/2026/l3bvc3qvmja0ndkyzjqtytuzni00zje5ltljyjetogm0yzayyzlly2q0l3bob3rv.jpg\" width=\"3072\" height=\"1728\"/></a></p>\n",
-				"content_text": "<a href=\"https://glass.photo/ffmike/5lvf213PQqVCytb8hWjCGq\"><img src=\"uploads/2026/l3bvc3qvmja0ndkyzjqtytuzni00zje5ltljyjetogm0yzayyzlly2q0l3bob3rv.jpg\" width=\"3072\" height=\"1728\"/></a>\n",
+				"content_html": "<p><a href=\"https://glass.photo/ffmike/5lvf213PQqVCytb8hWjCGq\"><img src=\"https://cdn.uploads.micro.blog/209740/2026/l3bvc3qvmja0ndkyzjqtytuzni00zje5ltljyjetogm0yzayyzlly2q0l3bob3rv.jpg\" width=\"3072\" height=\"1728\"/></a></p>\n",
+				"content_text": "<a href=\"https://glass.photo/ffmike/5lvf213PQqVCytb8hWjCGq\"><img src=\"https://cdn.uploads.micro.blog/209740/2026/l3bvc3qvmja0ndkyzjqtytuzni00zje5ltljyjetogm0yzayyzlly2q0l3bob3rv.jpg\" width=\"3072\" height=\"1728\"/></a>\n",
 				"date_published": "2026-12-10T16:28:23-08:00",
 				"url": "https://larkfarm.com/2026/12/10/misty-moss.html"
 			},
 			{
 				"id": "http://ffmike.micro.blog/2026/12/10/catching-the-fog.html",
 				"title": "Catching the fog.",
-				"content_html": "<p><a href=\"https://glass.photo/ffmike/2zGtwLczNcbw5qtlTkxIlL\"><img src=\"uploads/2026/l3bvc3qvndg1ngy3zwitndmwmc00mtlhltkynwity2qzyzu2ntq1otlml3bob3rv.jpg\" width=\"3072\" height=\"2304\"/></a></p>\n",
-				"content_text": "<a href=\"https://glass.photo/ffmike/2zGtwLczNcbw5qtlTkxIlL\"><img src=\"uploads/2026/l3bvc3qvndg1ngy3zwitndmwmc00mtlhltkynwity2qzyzu2ntq1otlml3bob3rv.jpg\" width=\"3072\" height=\"2304\"/></a>\n",
+				"content_html": "<p><a href=\"https://glass.photo/ffmike/2zGtwLczNcbw5qtlTkxIlL\"><img src=\"https://cdn.uploads.micro.blog/209740/2026/l3bvc3qvndg1ngy3zwitndmwmc00mtlhltkynwity2qzyzu2ntq1otlml3bob3rv.jpg\" width=\"3072\" height=\"2304\"/></a></p>\n",
+				"content_text": "<a href=\"https://glass.photo/ffmike/2zGtwLczNcbw5qtlTkxIlL\"><img src=\"https://cdn.uploads.micro.blog/209740/2026/l3bvc3qvndg1ngy3zwitndmwmc00mtlhltkynwity2qzyzu2ntq1otlml3bob3rv.jpg\" width=\"3072\" height=\"2304\"/></a>\n",
 				"date_published": "2026-12-10T15:58:27-08:00",
 				"url": "https://larkfarm.com/2026/12/10/catching-the-fog.html"
 			},
